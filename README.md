@@ -2,7 +2,9 @@
 
 A second desktop for Windows 11. Double-click the **Desktop 2** icon and a clean desktop opens full screen, with your own wallpaper and only the things you saved in it.
 
-![Desktop 2 with a few sample files](docs/screenshot.png)
+![Demo: files are dragged onto the Desktop 2 icon, Desktop 2 opens, two icons are moved, the wallpaper changes, and Back to Desktop closes it](docs/demo.gif)
+
+*Made from real pictures of the program with sample files. The normal desktop is a stand-in, and the pointer, dragging and captions are drawn on.*
 
 ## What it does
 
@@ -14,6 +16,8 @@ A second desktop for Windows 11. Double-click the **Desktop 2** icon and a clean
 - Press Esc or double-click **Back to Desktop** to close it. Drop files on that icon to send them back to your normal desktop.
 
 Your files are kept in a normal folder: `C:\Users\<you>\Desktop 2`.
+
+![Desktop 2 with a few sample files](docs/screenshot.png)
 
 ## Set it up
 
