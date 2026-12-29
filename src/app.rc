@@ -1,0 +1,4 @@
+#include "resource.h"
+IDI_MAIN ICON "desktop2.ico"
+IDI_BACK ICON "back.ico"
+1 24 "app.manifest"

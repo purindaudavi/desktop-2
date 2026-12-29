@@ -1,0 +1,8 @@
+# built program
+Desktop2.exe
+src/obj/
+Desktop2.zip
+
+# your own icon positions (contains your file names)
+layout.txt
+layout.txt.tmp
